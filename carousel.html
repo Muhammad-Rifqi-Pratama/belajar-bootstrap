@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</head>
+<body style="margin-bottom: 1000px;">
+    <div class="container py-3">
+        <!-- carousel -->
+        <div class="carousel slide carousel-fade" id="carousel" data-bs-ride="true">
+            <div class="carousel-inner">
+                <div class="carousel-item active" style="height: 500px;">
+                    <a href="#">
+                        <img src="images/sepatu-1.jpg" alt="" class="w-100 h-100 d-block" style="object-fit: cover;">
+                        <div class="carousel-caption">
+                            <h1>Jordan</h1>
+                            <p class="fs-5 fw-medium">Rp 10.000.000</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="carousel-item" style="height: 500px;">
+                    <a href="#">
+                        <img src="images/sepatu-2.jpg" alt="" class="w-100 h-100 d-block" style="object-fit: cover;">
+                        <div class="carousel-caption">
+                            <h1>Michael</h1>
+                            <p class="fs-5 fw-medium">Rp 7.000.000</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="carousel-item" style="height: 500px;">
+                    <a href="#">
+                        <img src="images/sepatu-3.jpg" alt="" class="w-100 h-100 d-block" style="object-fit: cover;">
+                        <div class="carousel-caption">
+                            <h1>Zhuxin</h1>
+                            <p class="fs-5 fw-medium">Rp 15.000.000</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- icons -->
+            <div class="carousel-control-prev" data-bs-target="#carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" style="cursor: pointer;"></span>
+                <span style="cursor: pointer;">prev</span>
+            </div>
+            <div class="carousel-control-next" data-bs-target="#carousel" data-bs-slide="next">
+                <span style="cursor: pointer;">next</span>
+                <span class="carousel-control-next-icon" style="cursor: pointer;"></span>
+            </div>
+            <!-- indicators -->
+             <div class="carousel-indicators">
+             <button data-bs-target="carousel" data-bs-slide-to="0" class="active"></button>
+             <button data-bs-target="carousel" data-bs-slide-to="1"></button>
+             <button data-bs-target="carousel" data-bs-slide-to="2"></button>
+             </div>
+        </div>
+    </div>
+</body>
+</html>

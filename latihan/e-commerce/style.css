@@ -1,0 +1,21 @@
+        .height-img {
+            height: 500px;
+        }
+        .height-img p {
+            margin-bottom: -10px;
+            line-height: 20px;
+        }
+        .height-img h1 {
+            margin-bottom: 7px;
+        }
+        @media (max-width:577px) {
+            .height-img {
+                height: 250px;
+            }
+            .indicators {
+                margin-bottom: 5px;
+            }
+            .icon-text {
+                display: none;
+            }
+        }
